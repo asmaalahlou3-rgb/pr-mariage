@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sérénité - Préparation au mariage intelligente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sauge: {
+                            50: '#f4f6f4',
+                            100: '#e4e9e5',
+                            500: '#7A9A82',
+                            600: '#5F7D66',
+                            700: '#4A6150',
+                        },
+                        terracotta: {
+                            500: '#D98A6C',
+                            600: '#C27355',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-gradient-to-b from-sauge-50 to-white">
+
+    <header class="container mx-auto px-6 py-6 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <i data-lucide="heart" class="text-sauge-600 w-8 h-8 fill-sauge-600"></i>
+            <span class="text-2xl font-bold text-gray-900">Sérénité</span>
+        </div>
+        <nav class="hidden md:flex space-x-8 text-gray-600 font-medium">
+            <a href="#concept" class="hover:text-sauge-600 transition">Le Concept</a>
+            <a href="#securite" class="hover:text-sauge-600 transition">Confidentialité</a>
+            <a href="#faq" class="hover:text-sauge-600 transition">FAQ</a>
+        </nav>
+        <a href="#cta" class="bg-sauge-600 text-white px-5 py-2.5 rounded-full hover:bg-sauge-700 transition font-medium shadow-sm">
+            Démarrer le test
+        </a>
+    </header>
+
+    <section class="container mx-auto px-6 pt-16 pb-24 text-center md:text-left md:flex md:items-center md:justify-between">
+        <div class="md:w-1/2 space-y-6">
+            <span class="bg-sauge-100 text-sauge-700 px-4 py-1.5 rounded-full text-sm font-semibold uppercase tracking-wider">
+                💍 Préparation au mariage intelligente
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
+                Évitez les non-dits.<br>Construisez sur du <span class="text-sauge-600">solide</span>.
+            </h1>
+            <p class="text-lg text-gray-600 max-w-lg">
+                Une évaluation guidée par IA pour faire le point sur votre bien-être physique et psychologique avant le grand "Oui". Sans jugement, 100% confidentiel.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 justify-center md:justify-start">
+                <a href="#" class="bg-terracotta-500 text-white px-8 py-4 rounded-xl hover:bg-terracotta-600 transition font-bold shadow-lg shadow-terracotta-500/20 text-center">
+                    Commencer mon évaluation
+                </a>
+                <a href="#concept" class="bg-white border-2 border-sauge-500 text-sauge-600 px-8 py-4 rounded-xl hover:bg-sauge-50 transition font-bold text-center">
+                    En savoir plus
+                </a>
+            </div>
+            <div class="flex items-center space-x-2 text-sm text-gray-500 pt-2 justify-center md:justify-start">
+                <i data-lucide="shield-check" class="w-5 h-5 text-sauge-500"></i>
+                <span>Données de santé chiffrées & conformes. Pas de CB requise.</span>
+            </div>
+        </div>
+        
+        <div class="md:w-5/12 mt-16 md:mt-0">
+            <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-6 relative">
+                <div class="absolute -top-5 -right-5 bg-terracotta-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">Focus Couple</div>
+                <div class="flex items-center space-x-4 mb-6">
+                    <div class="bg-sauge-100 p-3 rounded-full">
+                        <i data-lucide="brain" class="text-sauge-600 w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-gray-800">Évaluation de Bien-Être</h4>
+                        <p class="text-xs text-gray-500">Généré par Sérénité IA</p>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-gray-700">Communication & Attentes</span>
+                            <span class="text-sauge-600 font-bold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-100 rounded-full h-2">
+                            <div class="bg-sauge-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm mb-1">
+                            <span class="font-medium text-gray-700">Gestion du Stress</span>
+                            <span class="text-terracotta-500 font-bold">Points d'attention</span>
+                        </div>
+                        <div class="w-full bg-gray-100 rounded-full h-2">
+                            <div class="bg-terracotta-500 h-2 rounded-full" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 bg-sauge-50 p-4 rounded-lg text-sm text-sauge-700">
+                    <strong>💡 Suggestion de l'IA :</strong> Vous semblez avoir des attentes différentes concernant la gestion financière. Nous vous suggérons d'ouvrir le dialogue à l'aide de notre guide dédié en session 2.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-gray-100">
+
+    <section id="concept" class="container mx-auto px-6 py-24">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Pourquoi l'amour ne suffit pas à tout anticiper ?</h2>
+            <p class="text-lg text-gray-600">On passe des mois à choisir un traiteur, mais combien de temps à aborder nos projets de vie réels et notre santé globale ?</p>
+        </div>
+
+        <div class="grid md:grid-items md:grid-cols-3 gap-12">
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-sauge-100 text-sauge-600 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="clipboard-list" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Bilans Privés</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Répondez à des questionnaires d'échelles validées sur votre santé physique et mentale. Les résultats n'appartiennent qu'à vous.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-sauge-100 text-sauge-600 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Sessions Guidées</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Abordez les sujets délicats (valeurs, finances, projets) grâce à un comparatif intelligent et bienveillant, sans aucune "notation".</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition">
+                <div class="w-12 h-12 bg-sauge-100 text-sauge-600 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="stethoscope" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3">Prévention & Orientation</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Des alertes objectives vous permettent de détecter les risques en amont et de vous orienter vers les bons professionnels si nécessaire.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="securite" class="bg-sauge-50 py-24">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-3xl p-10 md:p-16 flex flex-col md:flex-row items-center justify-between border border-gray-100">
+                <div class="md:w-1/2 space-y-6">
+                    <div class="bg-sauge-100 text-sauge-700 w-12 h-12 rounded-xl flex items-center justify-center">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gray-900">Une sécurité et une éthique sans compromis</h2>
+                    <p class="text-gray-600 text-base leading-relaxed">
+                        Parce qu'on ne badine pas avec les données de santé et le bien-être émotionnel, nous respectons une éthique médicale stricte. Notre IA n'est pas un juge et ne pose aucun diagnostic.
+                    </p>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-center space-x-2">
+                            <i data-lucide="check-circle-2" class="text-sauge-500 w-5 h-5"></i>
+                            <span>Données ultra-sécurisées et chiffrées de bout en bout</span>
+                        </li>
+                        <li class="flex items-center space-x-2">
+                            <i data-lucide="check-circle-2" class="text-sauge-500 w-5 h-5"></i>
+                            <span>Consentement granulaire (partagez ce que vous voulez au conjoint)</span>
+                        </li>
+                    </ul>
+                    <button onclick="toggleModal()" class="text-sauge-600 font-semibold text-sm underline hover:text-sauge-700 transition">
+                        Consulter notre protocole de gestion des risques
+                    </button>
+                </div>
+                <div class="md:w-5/12 mt-10 md:mt-0 flex justify-center">
+                    <div class="text-center p-6 border-2 border-dashed border-sauge-500/50 rounded-2xl">
+                        <i data-lucide="lock" class="w-12 h-12 text-sauge-500 mx-auto mb-4"></i>
+                        <span class="font-bold text-gray-800 text-lg">Zéro stockage abusif</span>
+                        <p class="text-gray-500 text-xs mt-2">Droit à l'oubli et suppression<br>immédiate sur demande.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="container mx-auto px-6 py-24">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Des questions ? Nous avons les réponses.</h2>
+        </div>
+        <div class="max-w-3xl mx-auto space-y-6">
+            <div class="border-b border-gray-100 pb-4">
+                <h4 class="text-lg font-bold text-gray-800 mb-2">Est-ce que l'IA va nous dire si nous sommes compatibles ?</h4>
+                <p class="text-gray-600 text-sm">Absolument pas. Notre outil n'est pas un algorithme de "matching". C'est un support de prévention et de communication pour vous aider à déceler d'éventuels points d'attention physiques ou psychologiques et à engager le dialogue.</p>
+            </div>
+            <div class="border-b border-gray-100 pb-4">
+                <h4 class="text-lg font-bold text-gray-800 mb-2">Mon partenaire peut-il voir mes réponses médicales ?</h4>
+                <p class="text-gray-600 text-sm">Non. L'onboarding s'appuie sur un consentement granulaire. Vos réponses aux questionnaires d'antécédents et de santé mentale sont strictement privées, à moins que vous ne décidiez d'en exporter une version partagée.</p>
+            </div>
+            <div class="border-b border-gray-100 pb-4">
+                <h4 class="text-lg font-bold text-gray-800 mb-2">Est-ce que cela remplace un médecin ou un psychologue ?</h4>
+                <p class="text-gray-600 text-sm">En aucun cas. Sérénité est un outil de pré-évaluation et d'orientation. Si des scores limites ou des signaux d'alerte sont identifiés, l'outil vous suggèrera simplement d'aller consulter un professionnel de santé spécialisé.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="bg-sauge-700 text-white py-20 text-center">
+        <div class="container mx-auto px-6 max-w-3xl space-y-6">
+            <h2 class="text-3xl md:text-4xl font-bold">Préparez votre avenir à deux dès aujourd'hui</h2>
+            <p class="text-sauge-50 text-lg">Offrez-vous la tranquillité d'esprit avant de vous engager pour la vie.</p>
+            <div class="pt-4">
+                <a href="#" class="bg-white text-sauge-700 px-8 py-4 rounded-xl hover:bg-sauge-50 transition font-bold shadow-lg text-lg">
+                    Créer mon compte couple
+                </a>
+            </div>
+            <p class="text-xs text-sauge-100">Inclus : 1 bilan individuel par partenaire + 1 session de dialogue guidée.</p>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-100 py-10">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 space-y-4 md:space-y-0">
+            <span>© 2026 Sérénité. Tous droits réservés.</span>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-sauge-600 transition">Mentions légales</a>
+                <a href="#" class="hover:text-sauge-600 transition">Données personnelles</a>
+                <a href="#" class="hover:text-sauge-600 transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="riskModal" class="hidden fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-2xl w-full p-8 space-y-6 max-h-[85vh] overflow-y-auto">
+            <div class="flex justify-between items-center border-b pb-4">
+                <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <i data-lucide="alert-triangle" class="text-amber-500 w-6 h-6"></i> Protocole de Gestion des Risques
+                </h3>
+                <button onclick="toggleModal()" class="text-gray-400 hover:text-gray-600 transition">
+                    <i data-lucide="x" class="w-6 h-6"></i>
+                </button>
+            </div>
+            <div class="space-y-4 text-sm text-gray-600 leading-relaxed">
+                <div class="bg-red-50 p-4 rounded-lg text-red-800">
+                    <strong>Note cruciale :</strong> Notre Agent IA n'est ni un médecin, ni un psychologue. Il ne délivre aucun diagnostic.
+                </div>
+                <h4 class="font-bold text-gray-800">1. Détection des cas d'urgence</h4>
+                <p>En cas de détection par le moteur de règles de scores alarmants (ex: détresse psychologique sévère, violence auto ou hétéro-induite), le parcours s'interrompt immédiatement.</p>
+                <h4 class="font-bold text-gray-800">2. Déconnexion IA pour les cas complexes</h4>
+                <p>L'IA s'abstient de générer des conseils textuels personnalisés si les données de santé de l'utilisateur indiquent une zone hautement instable. L'application bascule alors sur l'affichage exclusif de coordonnées de structures d'aide d'urgence et de numéros nationaux.</p>
+                <h4 class="font-bold text-gray-800">3. Non-notation et neutralité</h4>
+                <p>L'algorithme s'interdit catégoriquement de quantifier la viabilité d'un couple (pas de "matching score"). Notre rôle se cantonne à l'ouverture de la discussion et à l'aide à la communication.</p>
+            </div>
+            <div class="flex justify-end pt-4 border-t">
+                <button onclick="toggleModal()" class="bg-sauge-600 text-white px-6 py-2.5 rounded-lg hover:bg-sauge-700 transition font-medium">
+                    J'ai compris
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function toggleModal() {
+            const modal = document.getElementById('riskModal');
+            modal.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
